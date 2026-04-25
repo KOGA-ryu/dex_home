@@ -1,0 +1,4 @@
+[workspace]
+members = ["dex-editor-core"]
+resolver = "2"
+

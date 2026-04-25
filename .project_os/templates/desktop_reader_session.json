@@ -1,0 +1,54 @@
+{
+  "templateId": "desktop_reader_session",
+  "name": "Desktop Reader Session",
+  "projectType": "desktop_app",
+  "architecturePattern": "desktop_reader_session",
+  "summary": "Single-window PySide reader with pure parsing/session modules, local progress persistence, a platform speech adapter, and flow-first desktop tests.",
+  "moduleRoles": [
+    "main_window:ui_orchestration",
+    "parser:pure_text_parser",
+    "playback_session:sentence_state_machine",
+    "reading_progress:local_persistence",
+    "speech_engine:platform_adapter",
+    "study_library:corpus_loader"
+  ],
+  "flowBundle": [
+    "auto_advance",
+    "progress_resume",
+    "sentence_playback",
+    "startup_restore",
+    "study_selection_load",
+    "window_integration_smoke"
+  ],
+  "testingShape": [
+    "file_backed_progress",
+    "session_state_machine",
+    "study_selection_flows",
+    "window_integration"
+  ],
+  "uiTraits": [
+    "active_highlight",
+    "pyside_desktop",
+    "selection_driven",
+    "transport_controls"
+  ],
+  "exampleRefs": [
+    "/Users/kogaryu/dev/vox/app/main_window.py",
+    "/Users/kogaryu/dev/vox/app/playback_session.py",
+    "/Users/kogaryu/dev/vox/app/study_library.py",
+    "/Users/kogaryu/dev/vox/tests/test_main_window.py",
+    "/Users/kogaryu/dev/vox/tests/test_playback_session.py"
+  ],
+  "proofRefs": [
+    "/Users/kogaryu/dev/vox/tests/test_main_window.py",
+    "/Users/kogaryu/dev/vox/tests/test_playback_session.py",
+    "/Users/kogaryu/dev/vox/tests/test_reading_progress.py",
+    "/Users/kogaryu/dev/vox/tests/test_study_library.py",
+    "tests/new_seed_proof.py"
+  ],
+  "sourceMemoryProjects": [
+    "vox"
+  ],
+  "createdAt": "2026-04-24T20:24:24.693Z",
+  "updatedAt": "2026-04-24T20:24:24.728Z"
+}

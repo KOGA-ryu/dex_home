@@ -1,0 +1,3 @@
+# Decisions
+
+- Project scaffold initialized.

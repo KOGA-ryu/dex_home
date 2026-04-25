@@ -1,0 +1,23 @@
+version: 1
+entries:
+  @2c:
+    token: "@2c"
+    family: code
+    label: "Desktop Orchestrator"
+    description: "Desktop-app scaffold with a single orchestration surface, pure support modules, local persistence, and flow-first tests."
+    traits:
+      family: desktop_pyside_orchestrator
+      state_model: session_driven
+      persistence: file_backed_local
+      testing:
+        - flow_first
+        - integration_edges
+    templateBindings:
+      - desktop_pyside_orchestrator
+      - session_driven_scaffold
+    promptRefs:
+      - /Users/kogaryu/dev/build-protocol/skills/desktop-app-build.md
+      - /Users/kogaryu/dev/codex-skills/orchestration/build-feature-pipeline/SKILL.md
+    exampleRefs:
+      - /Users/kogaryu/dev/vox/app/main_window.py
+      - /Users/kogaryu/dev/vox/tests/test_main_window.py

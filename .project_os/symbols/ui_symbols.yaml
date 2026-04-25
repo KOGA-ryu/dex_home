@@ -1,0 +1,23 @@
+version: 1
+entries:
+  #4b:
+    token: "#4b"
+    family: ui
+    label: "Forest Dark Moody"
+    description: "Dense, moody operator shell styling with layered panels, moss-and-gold accents, and subdued motion."
+    traits:
+      family: forest
+      mood: dark
+      density: dense
+      contrast: medium_high
+      accent: moss_gold
+      layout: three_pane_operator_shell
+    templateBindings:
+      - dense_operator_shell
+      - forest_dark_moody
+    promptRefs:
+      - /Users/kogaryu/dev/build-protocol/skills/ui-build.md
+      - /Users/kogaryu/dev/codex-skills/methodology/plan-feature/SKILL.md
+    exampleRefs:
+      - /Users/kogaryu/dev/skynet/qt/qml/AppWindow.qml
+      - /Users/kogaryu/dev/skynet/docs/UI_SHELL_CONTRACT.md

@@ -1,0 +1,66 @@
+{
+  "projectId": "dex_home",
+  "repoRoot": "/Users/kogaryu/dev/dex_home",
+  "projectType": "software_project",
+  "phase": "phase-1",
+  "milestone": "milestone-1",
+  "rootDex": {
+    "id": "root",
+    "kind": "root",
+    "domain": "project",
+    "executionRole": "organizer",
+    "owner": "ace",
+    "defaultRefs": [
+      ".project_os/root/project_manifest.yaml",
+      ".project_os/root/roadmap.md"
+    ]
+  },
+  "managers": [
+    {
+      "id": "manager-backend",
+      "kind": "manager",
+      "domain": "backend",
+      "executionRole": "organizer",
+      "owner": "meitner",
+      "defaultRefs": [
+        ".project_os/managers/backend.md"
+      ]
+    },
+    {
+      "id": "manager-ui",
+      "kind": "manager",
+      "domain": "ui",
+      "executionRole": "organizer",
+      "owner": "plato",
+      "defaultRefs": [
+        ".project_os/managers/ui.md"
+      ]
+    },
+    {
+      "id": "manager-data",
+      "kind": "manager",
+      "domain": "data",
+      "executionRole": "organizer",
+      "owner": "data-manager",
+      "defaultRefs": [
+        ".project_os/managers/data.md"
+      ]
+    },
+    {
+      "id": "manager-docs",
+      "kind": "manager",
+      "domain": "docs",
+      "executionRole": "organizer",
+      "owner": "docs-manager",
+      "defaultRefs": [
+        ".project_os/managers/docs.md"
+      ]
+    }
+  ],
+  "selectedSymbols": {},
+  "memorySources": [
+    "vox"
+  ],
+  "createdAt": "2026-04-24T20:13:09.255Z",
+  "updatedAt": "2026-04-24T20:13:14.944Z"
+}

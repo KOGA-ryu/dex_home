@@ -1,0 +1,12 @@
+{
+  "name": "dex-home",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dex session shell scaffold adapted from open-multi-agent primitives.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "cli": "node dist/cli/main.js",
+    "test": "npm run build && node --test dist/__tests__/*.test.js"
+  }
+}

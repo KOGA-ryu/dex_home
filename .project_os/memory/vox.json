@@ -1,0 +1,60 @@
+{
+  "projectId": "vox",
+  "sourceRepoRoot": "/Users/kogaryu/dev/vox",
+  "projectType": "desktop_app",
+  "architecture": {
+    "pattern": "desktop_reader_session",
+    "summary": "Single-window desktop reader with pure support modules, file-backed progress, a platform speech adapter, and flow-first tests.",
+    "moduleRoles": [
+      "main_window:ui_orchestration",
+      "parser:pure_text_parser",
+      "playback_session:sentence_state_machine",
+      "reading_progress:local_persistence",
+      "speech_engine:platform_adapter",
+      "study_library:corpus_loader"
+    ]
+  },
+  "flows": [
+    "auto_advance",
+    "progress_resume",
+    "sentence_playback",
+    "startup_restore",
+    "study_selection_load",
+    "window_integration_smoke"
+  ],
+  "tests": [
+    "/Users/kogaryu/dev/vox/tests/test_main_window.py",
+    "/Users/kogaryu/dev/vox/tests/test_playback_session.py",
+    "/Users/kogaryu/dev/vox/tests/test_reading_progress.py",
+    "/Users/kogaryu/dev/vox/tests/test_study_completion.py",
+    "/Users/kogaryu/dev/vox/tests/test_study_events.py",
+    "/Users/kogaryu/dev/vox/tests/test_study_library.py",
+    "/Users/kogaryu/dev/vox/tests/test_study_review.py"
+  ],
+  "uiTraits": [
+    "active_highlight",
+    "pyside_desktop",
+    "selection_driven",
+    "transport_controls"
+  ],
+  "failureModes": [
+    "empty_text_guard",
+    "platform_specific_runtime",
+    "restore_without_autoplay"
+  ],
+  "contractRefs": [
+    "/Users/kogaryu/dev/vox/README.md",
+    "/Users/kogaryu/dev/vox/docs/progress.md"
+  ],
+  "exampleRefs": [
+    "/Users/kogaryu/dev/vox/app/main_window.py",
+    "/Users/kogaryu/dev/vox/app/playback_session.py",
+    "/Users/kogaryu/dev/vox/app/study_library.py",
+    "/Users/kogaryu/dev/vox/tests/test_main_window.py",
+    "/Users/kogaryu/dev/vox/tests/test_playback_session.py"
+  ],
+  "linkedTemplateIds": [
+    "desktop_reader_session"
+  ],
+  "createdAt": "2026-04-24T20:13:14.941Z"
+}

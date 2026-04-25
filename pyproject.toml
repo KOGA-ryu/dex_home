@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dex-data"
+version = "0.1.0"
+description = "Dex Python packages for data workflows and the Qt control-room client."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+data = [
+  "httpx>=0.27,<1",
+  "orjson>=3.10,<4",
+  "polars>=1.8,<2",
+  "pyarrow>=17,<20",
+  "pydantic>=2.8,<3"
+]
+ui = ["PySide6>=6.8,<7"]
+
+[project.scripts]
+dex-ui = "dex_ui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]
